@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:03,799
+Hello, this is Better Mockingbird.
+
+2
+00:00:03,799 --> 00:00:07,599
+I'm recording a short demo to test transcription.
+
+3
+00:00:07,599 --> 00:00:11,199
+The quick brown fox jumps over the lazy dog.
+
+4
+00:00:11,199 --> 00:00:13,000
+Thank you!
